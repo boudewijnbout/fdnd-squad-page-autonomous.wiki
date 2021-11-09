@@ -1,4 +1,3 @@
-# Wiki
 ## Analyseren 
 Eerst hadden we voorbeelden gezocht van verschillende overzichtspagina’s. Ieder persoon heeft 10 verschillende overzichtspagina’s gezocht en op miro geplaatst. We hadden naar elkaars voorbeeld overzichtspagina’s gekeken en inspiratie gekregen voor onze eigen overzichtspagina.
 
